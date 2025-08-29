@@ -1,0 +1,618 @@
+2025-08-29 17:52:31.707 +05:00 [INF]
+Message: User profile is available. Using 'C:\Users\xubai\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+Context: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager
+Properties: 
+    {"EventId":{"Id":63,"Name":"UsingProfileAsKeyRepositoryWithDPAPI"},"MachineName":"ONYX","ThreadId":1,"Application":"CleanArchitectureAPI"}
+2025-08-29 17:52:31.917 +05:00 [INF]
+Message: Now listening on: http://localhost:5145
+Context: Microsoft.Hosting.Lifetime
+Properties: 
+    {"EventId":{"Id":14,"Name":"ListeningOnAddress"},"MachineName":"ONYX","ThreadId":1,"Application":"CleanArchitectureAPI"}
+2025-08-29 17:52:31.977 +05:00 [INF]
+Message: Application started. Press Ctrl+C to shut down.
+Context: Microsoft.Hosting.Lifetime
+Properties: 
+    {"MachineName":"ONYX","ThreadId":1,"Application":"CleanArchitectureAPI"}
+2025-08-29 17:52:31.979 +05:00 [INF]
+Message: Hosting environment: Development
+Context: Microsoft.Hosting.Lifetime
+Properties: 
+    {"MachineName":"ONYX","ThreadId":1,"Application":"CleanArchitectureAPI"}
+2025-08-29 17:52:31.980 +05:00 [INF]
+Message: Content root path: C:\Users\xubai\Desktop\SerilogDemo\API
+Context: Microsoft.Hosting.Lifetime
+Properties: 
+    {"MachineName":"ONYX","ThreadId":1,"Application":"CleanArchitectureAPI"}
+2025-08-29 17:53:36.518 +05:00 [INF]
+Message: Request starting HTTP/1.1 GET http://localhost:5145/ - null null
+Context: Microsoft.AspNetCore.Hosting.Diagnostics
+Properties: 
+    {"EventId":{"Id":1},"RequestId":"0HNF6VC8PR76R:00000001","RequestPath":"/","ConnectionId":"0HNF6VC8PR76R","MachineName":"ONYX","ThreadId":11,"Application":"CleanArchitectureAPI"}
+2025-08-29 17:53:36.922 +05:00 [INF]
+Message: Starting request GET /
+Context: API.Middleware.RequestLoggingMiddleware
+Properties: 
+    {"RequestId":"0HNF6VC8PR76R:00000001","RequestPath":"/","ConnectionId":"0HNF6VC8PR76R","MachineName":"ONYX","ThreadId":13,"Application":"CleanArchitectureAPI"}
+2025-08-29 17:53:37.072 +05:00 [INF]
+Message: Request GET / completed with status code 404 in 152ms
+Context: API.Middleware.RequestLoggingMiddleware
+Properties: 
+    {"RequestId":"0HNF6VC8PR76R:00000001","RequestPath":"/","ConnectionId":"0HNF6VC8PR76R","MachineName":"ONYX","ThreadId":13,"Application":"CleanArchitectureAPI"}
+2025-08-29 17:53:37.094 +05:00 [INF]
+Message: Request finished HTTP/1.1 GET http://localhost:5145/ - 404 0 null 599.2568ms
+Context: Microsoft.AspNetCore.Hosting.Diagnostics
+Properties: 
+    {"EventId":{"Id":2},"RequestId":"0HNF6VC8PR76R:00000001","RequestPath":"/","ConnectionId":"0HNF6VC8PR76R","MachineName":"ONYX","ThreadId":13,"Application":"CleanArchitectureAPI"}
+2025-08-29 17:53:37.104 +05:00 [INF]
+Message: Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5145/, Response status code: 404
+Context: Microsoft.AspNetCore.Hosting.Diagnostics
+Properties: 
+    {"EventId":{"Id":16},"RequestId":"0HNF6VC8PR76R:00000001","RequestPath":"/","ConnectionId":"0HNF6VC8PR76R","MachineName":"ONYX","ThreadId":13,"Application":"CleanArchitectureAPI"}
+2025-08-29 17:55:13.668 +05:00 [INF]
+Message: Request starting HTTP/1.1 GET http://localhost:5145/swagger/index.html - null null
+Context: Microsoft.AspNetCore.Hosting.Diagnostics
+Properties: 
+    {"EventId":{"Id":1},"RequestId":"0HNF6VC8PR76R:00000002","RequestPath":"/swagger/index.html","ConnectionId":"0HNF6VC8PR76R","MachineName":"ONYX","ThreadId":19,"Application":"CleanArchitectureAPI"}
+2025-08-29 17:55:13.864 +05:00 [INF]
+Message: Request finished HTTP/1.1 GET http://localhost:5145/swagger/index.html - 200 null text/html;charset=utf-8 208.6931ms
+Context: Microsoft.AspNetCore.Hosting.Diagnostics
+Properties: 
+    {"EventId":{"Id":2},"RequestId":"0HNF6VC8PR76R:00000002","RequestPath":"/swagger/index.html","ConnectionId":"0HNF6VC8PR76R","MachineName":"ONYX","ThreadId":20,"Application":"CleanArchitectureAPI"}
+2025-08-29 17:55:13.936 +05:00 [INF]
+Message: Request starting HTTP/1.1 GET http://localhost:5145/swagger/swagger-ui.css - null null
+Context: Microsoft.AspNetCore.Hosting.Diagnostics
+Properties: 
+    {"EventId":{"Id":1},"RequestId":"0HNF6VC8PR76R:00000003","RequestPath":"/swagger/swagger-ui.css","ConnectionId":"0HNF6VC8PR76R","MachineName":"ONYX","ThreadId":19,"Application":"CleanArchitectureAPI"}
+2025-08-29 17:55:13.941 +05:00 [INF]
+Message: Request starting HTTP/1.1 GET http://localhost:5145/swagger/index.css - null null
+Context: Microsoft.AspNetCore.Hosting.Diagnostics
+Properties: 
+    {"EventId":{"Id":1},"RequestId":"0HNF6VC8PR76T:00000001","RequestPath":"/swagger/index.css","ConnectionId":"0HNF6VC8PR76T","MachineName":"ONYX","ThreadId":17,"Application":"CleanArchitectureAPI"}
+2025-08-29 17:55:13.947 +05:00 [INF]
+Message: Request starting HTTP/1.1 GET http://localhost:5145/swagger/swagger-ui-bundle.js - null null
+Context: Microsoft.AspNetCore.Hosting.Diagnostics
+Properties: 
+    {"EventId":{"Id":1},"RequestId":"0HNF6VC8PR76U:00000001","RequestPath":"/swagger/swagger-ui-bundle.js","ConnectionId":"0HNF6VC8PR76U","MachineName":"ONYX","ThreadId":21,"Application":"CleanArchitectureAPI"}
+2025-08-29 17:55:13.950 +05:00 [INF]
+Message: Request starting HTTP/1.1 GET http://localhost:5145/_framework/aspnetcore-browser-refresh.js - null null
+Context: Microsoft.AspNetCore.Hosting.Diagnostics
+Properties: 
+    {"EventId":{"Id":1},"RequestId":"0HNF6VC8PR771:00000001","RequestPath":"/_framework/aspnetcore-browser-refresh.js","ConnectionId":"0HNF6VC8PR771","MachineName":"ONYX","ThreadId":18,"Application":"CleanArchitectureAPI"}
+2025-08-29 17:55:13.950 +05:00 [INF]
+Message: Request starting HTTP/1.1 GET http://localhost:5145/swagger/swagger-ui-standalone-preset.js - null null
+Context: Microsoft.AspNetCore.Hosting.Diagnostics
+Properties: 
+    {"EventId":{"Id":1},"RequestId":"0HNF6VC8PR76V:00000001","RequestPath":"/swagger/swagger-ui-standalone-preset.js","ConnectionId":"0HNF6VC8PR76V","MachineName":"ONYX","ThreadId":20,"Application":"CleanArchitectureAPI"}
+2025-08-29 17:55:13.985 +05:00 [INF]
+Message: Request starting HTTP/1.1 GET http://localhost:5145/swagger/index.js - null null
+Context: Microsoft.AspNetCore.Hosting.Diagnostics
+Properties: 
+    {"EventId":{"Id":1},"RequestId":"0HNF6VC8PR770:00000001","RequestPath":"/swagger/index.js","ConnectionId":"0HNF6VC8PR770","MachineName":"ONYX","ThreadId":23,"Application":"CleanArchitectureAPI"}
+2025-08-29 17:55:14.002 +05:00 [INF]
+Message: Request finished HTTP/1.1 GET http://localhost:5145/_framework/aspnetcore-browser-refresh.js - 200 16491 application/javascript; charset=utf-8 51.7293ms
+Context: Microsoft.AspNetCore.Hosting.Diagnostics
+Properties: 
+    {"EventId":{"Id":2},"RequestId":"0HNF6VC8PR771:00000001","RequestPath":"/_framework/aspnetcore-browser-refresh.js","ConnectionId":"0HNF6VC8PR771","MachineName":"ONYX","ThreadId":18,"Application":"CleanArchitectureAPI"}
+2025-08-29 17:55:14.002 +05:00 [INF]
+Message: Request finished HTTP/1.1 GET http://localhost:5145/swagger/index.js - 200 null application/javascript;charset=utf-8 16.6321ms
+Context: Microsoft.AspNetCore.Hosting.Diagnostics
+Properties: 
+    {"EventId":{"Id":2},"RequestId":"0HNF6VC8PR770:00000001","RequestPath":"/swagger/index.js","ConnectionId":"0HNF6VC8PR770","MachineName":"ONYX","ThreadId":23,"Application":"CleanArchitectureAPI"}
+2025-08-29 17:55:14.181 +05:00 [INF]
+Message: Request finished HTTP/1.1 GET http://localhost:5145/swagger/index.css - 200 152 text/css 240.0337ms
+Context: Microsoft.AspNetCore.Hosting.Diagnostics
+Properties: 
+    {"EventId":{"Id":2},"RequestId":"0HNF6VC8PR76T:00000001","RequestPath":"/swagger/index.css","ConnectionId":"0HNF6VC8PR76T","MachineName":"ONYX","ThreadId":17,"Application":"CleanArchitectureAPI"}
+2025-08-29 17:55:14.181 +05:00 [INF]
+Message: Request finished HTTP/1.1 GET http://localhost:5145/swagger/swagger-ui.css - 200 23647 text/css 245.4761ms
+Context: Microsoft.AspNetCore.Hosting.Diagnostics
+Properties: 
+    {"EventId":{"Id":2},"RequestId":"0HNF6VC8PR76R:00000003","RequestPath":"/swagger/swagger-ui.css","ConnectionId":"0HNF6VC8PR76R","MachineName":"ONYX","ThreadId":19,"Application":"CleanArchitectureAPI"}
+2025-08-29 17:55:14.188 +05:00 [INF]
+Message: Request finished HTTP/1.1 GET http://localhost:5145/swagger/swagger-ui-standalone-preset.js - 200 70860 text/javascript 237.928ms
+Context: Microsoft.AspNetCore.Hosting.Diagnostics
+Properties: 
+    {"EventId":{"Id":2},"RequestId":"0HNF6VC8PR76V:00000001","RequestPath":"/swagger/swagger-ui-standalone-preset.js","ConnectionId":"0HNF6VC8PR76V","MachineName":"ONYX","ThreadId":20,"Application":"CleanArchitectureAPI"}
+2025-08-29 17:55:14.196 +05:00 [INF]
+Message: Request starting HTTP/1.1 GET http://localhost:5145/_vs/browserLink - null null
+Context: Microsoft.AspNetCore.Hosting.Diagnostics
+Properties: 
+    {"EventId":{"Id":1},"RequestId":"0HNF6VC8PR76R:00000004","RequestPath":"/_vs/browserLink","ConnectionId":"0HNF6VC8PR76R","MachineName":"ONYX","ThreadId":19,"Application":"CleanArchitectureAPI"}
+2025-08-29 17:55:14.231 +05:00 [INF]
+Message: Request finished HTTP/1.1 GET http://localhost:5145/swagger/swagger-ui-bundle.js - 200 417980 text/javascript 284.2372ms
+Context: Microsoft.AspNetCore.Hosting.Diagnostics
+Properties: 
+    {"EventId":{"Id":2},"RequestId":"0HNF6VC8PR76U:00000001","RequestPath":"/swagger/swagger-ui-bundle.js","ConnectionId":"0HNF6VC8PR76U","MachineName":"ONYX","ThreadId":18,"Application":"CleanArchitectureAPI"}
+2025-08-29 17:55:14.293 +05:00 [INF]
+Message: Request finished HTTP/1.1 GET http://localhost:5145/_vs/browserLink - 200 null text/javascript; charset=UTF-8 97.8746ms
+Context: Microsoft.AspNetCore.Hosting.Diagnostics
+Properties: 
+    {"EventId":{"Id":2},"RequestId":"0HNF6VC8PR76R:00000004","RequestPath":"/_vs/browserLink","ConnectionId":"0HNF6VC8PR76R","MachineName":"ONYX","ThreadId":19,"Application":"CleanArchitectureAPI"}
+2025-08-29 17:55:14.432 +05:00 [INF]
+Message: Request starting HTTP/1.1 GET http://localhost:5145/swagger/v1/swagger.json - null null
+Context: Microsoft.AspNetCore.Hosting.Diagnostics
+Properties: 
+    {"EventId":{"Id":1},"RequestId":"0HNF6VC8PR76R:00000005","RequestPath":"/swagger/v1/swagger.json","ConnectionId":"0HNF6VC8PR76R","MachineName":"ONYX","ThreadId":26,"Application":"CleanArchitectureAPI"}
+2025-08-29 17:55:14.456 +05:00 [INF]
+Message: Request starting HTTP/1.1 GET http://localhost:5145/swagger/favicon-32x32.png - null null
+Context: Microsoft.AspNetCore.Hosting.Diagnostics
+Properties: 
+    {"EventId":{"Id":1},"RequestId":"0HNF6VC8PR76U:00000002","RequestPath":"/swagger/favicon-32x32.png","ConnectionId":"0HNF6VC8PR76U","MachineName":"ONYX","ThreadId":19,"Application":"CleanArchitectureAPI"}
+2025-08-29 17:55:14.461 +05:00 [INF]
+Message: Request finished HTTP/1.1 GET http://localhost:5145/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 29.0714ms
+Context: Microsoft.AspNetCore.Hosting.Diagnostics
+Properties: 
+    {"EventId":{"Id":2},"RequestId":"0HNF6VC8PR76R:00000005","RequestPath":"/swagger/v1/swagger.json","ConnectionId":"0HNF6VC8PR76R","MachineName":"ONYX","ThreadId":26,"Application":"CleanArchitectureAPI"}
+2025-08-29 17:55:14.462 +05:00 [INF]
+Message: Request finished HTTP/1.1 GET http://localhost:5145/swagger/favicon-32x32.png - 200 628 image/png 6.2057ms
+Context: Microsoft.AspNetCore.Hosting.Diagnostics
+Properties: 
+    {"EventId":{"Id":2},"RequestId":"0HNF6VC8PR76U:00000002","RequestPath":"/swagger/favicon-32x32.png","ConnectionId":"0HNF6VC8PR76U","MachineName":"ONYX","ThreadId":19,"Application":"CleanArchitectureAPI"}
+2025-08-29 17:55:58.232 +05:00 [INF]
+Message: Request starting HTTP/1.1 POST http://localhost:5145/api/Auth/login - application/json 64
+Context: Microsoft.AspNetCore.Hosting.Diagnostics
+Properties: 
+    {"EventId":{"Id":1},"RequestId":"0HNF6VC8PR76R:00000006","RequestPath":"/api/Auth/login","ConnectionId":"0HNF6VC8PR76R","MachineName":"ONYX","ThreadId":26,"Application":"CleanArchitectureAPI"}
+2025-08-29 17:55:58.297 +05:00 [INF]
+Message: Starting request POST /api/Auth/login
+Context: API.Middleware.RequestLoggingMiddleware
+Properties: 
+    {"RequestId":"0HNF6VC8PR76R:00000006","RequestPath":"/api/Auth/login","ConnectionId":"0HNF6VC8PR76R","MachineName":"ONYX","ThreadId":26,"Application":"CleanArchitectureAPI"}
+2025-08-29 17:55:58.374 +05:00 [INF]
+Message: Executing endpoint 'API.Controllers.AuthController.Login (API)'
+Context: Microsoft.AspNetCore.Routing.EndpointMiddleware
+Properties: 
+    {"EventId":{"Name":"ExecutingEndpoint"},"RequestId":"0HNF6VC8PR76R:00000006","RequestPath":"/api/Auth/login","ConnectionId":"0HNF6VC8PR76R","MachineName":"ONYX","ThreadId":26,"Application":"CleanArchitectureAPI"}
+2025-08-29 17:55:58.469 +05:00 [INF]
+Message: Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.String]] Login(Application.Authentication.Commands.LoginCommand) on controller API.Controllers.AuthController (API).
+Context: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker
+Properties: 
+    {"EventId":{"Id":102,"Name":"ControllerActionExecuting"},"ActionId":"32589444-33fc-40d2-bbbd-3ea70835c0ed","ActionName":"API.Controllers.AuthController.Login (API)","RequestId":"0HNF6VC8PR76R:00000006","RequestPath":"/api/Auth/login","ConnectionId":"0HNF6VC8PR76R","MachineName":"ONYX","ThreadId":26,"Application":"CleanArchitectureAPI"}
+2025-08-29 17:55:58.576 +05:00 [INF]
+Message: Login attempt for user: zubair@gmail.com
+Context: API.Controllers.AuthController
+Properties: 
+    {"ActionId":"32589444-33fc-40d2-bbbd-3ea70835c0ed","ActionName":"API.Controllers.AuthController.Login (API)","RequestId":"0HNF6VC8PR76R:00000006","RequestPath":"/api/Auth/login","ConnectionId":"0HNF6VC8PR76R","MachineName":"ONYX","ThreadId":26,"Application":"CleanArchitectureAPI"}
+2025-08-29 17:55:58.861 +05:00 [INF]
+Message: Handling LoginCommand for user: zubair@gmail.com
+Context: Application.Authentication.Commands.LoginCommandHandler
+Properties: 
+    {"ActionId":"32589444-33fc-40d2-bbbd-3ea70835c0ed","ActionName":"API.Controllers.AuthController.Login (API)","RequestId":"0HNF6VC8PR76R:00000006","RequestPath":"/api/Auth/login","ConnectionId":"0HNF6VC8PR76R","MachineName":"ONYX","ThreadId":26,"Application":"CleanArchitectureAPI"}
+2025-08-29 17:55:58.867 +05:00 [INF]
+Message: Getting user with username: zubair@gmail.com
+Context: Infrastructure.Persistence.UserRepository
+Properties: 
+    {"ActionId":"32589444-33fc-40d2-bbbd-3ea70835c0ed","ActionName":"API.Controllers.AuthController.Login (API)","RequestId":"0HNF6VC8PR76R:00000006","RequestPath":"/api/Auth/login","ConnectionId":"0HNF6VC8PR76R","MachineName":"ONYX","ThreadId":26,"Application":"CleanArchitectureAPI"}
+2025-08-29 17:56:00.061 +05:00 [WRN]
+Message: User not found during login attempt: zubair@gmail.com
+Context: Application.Authentication.Commands.LoginCommandHandler
+Properties: 
+    {"ActionId":"32589444-33fc-40d2-bbbd-3ea70835c0ed","ActionName":"API.Controllers.AuthController.Login (API)","RequestId":"0HNF6VC8PR76R:00000006","RequestPath":"/api/Auth/login","ConnectionId":"0HNF6VC8PR76R","MachineName":"ONYX","ThreadId":26,"Application":"CleanArchitectureAPI"}
+2025-08-29 17:56:00.474 +05:00 [WRN]
+Message: Login failed for user: zubair@gmail.com
+Context: API.Controllers.AuthController
+Properties: 
+    {"ActionId":"32589444-33fc-40d2-bbbd-3ea70835c0ed","ActionName":"API.Controllers.AuthController.Login (API)","RequestId":"0HNF6VC8PR76R:00000006","RequestPath":"/api/Auth/login","ConnectionId":"0HNF6VC8PR76R","MachineName":"ONYX","ThreadId":26,"Application":"CleanArchitectureAPI"}
+System.Exception: Invalid username or password
+   at Application.Authentication.Commands.LoginCommandHandler.Handle(LoginCommand request, CancellationToken cancellationToken) in C:\Users\xubai\Desktop\SerilogDemo\Application\Authentication\Commands\LoginCommandHandler.cs:line 34
+   at API.Controllers.AuthController.Login(LoginCommand command) in C:\Users\xubai\Desktop\SerilogDemo\API\Controllers\AuthController.cs:line 32
+2025-08-29 17:56:00.554 +05:00 [INF]
+Message: Executing UnauthorizedObjectResult, writing value of type 'System.String'.
+Context: Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor
+Properties: 
+    {"EventId":{"Id":1,"Name":"ObjectResultExecuting"},"ActionId":"32589444-33fc-40d2-bbbd-3ea70835c0ed","ActionName":"API.Controllers.AuthController.Login (API)","RequestId":"0HNF6VC8PR76R:00000006","RequestPath":"/api/Auth/login","ConnectionId":"0HNF6VC8PR76R","MachineName":"ONYX","ThreadId":26,"Application":"CleanArchitectureAPI"}
+2025-08-29 17:56:00.566 +05:00 [INF]
+Message: Executed action API.Controllers.AuthController.Login (API) in 2082.9014ms
+Context: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker
+Properties: 
+    {"EventId":{"Id":105,"Name":"ActionExecuted"},"RequestId":"0HNF6VC8PR76R:00000006","RequestPath":"/api/Auth/login","ConnectionId":"0HNF6VC8PR76R","MachineName":"ONYX","ThreadId":26,"Application":"CleanArchitectureAPI"}
+2025-08-29 17:56:00.569 +05:00 [INF]
+Message: Executed endpoint 'API.Controllers.AuthController.Login (API)'
+Context: Microsoft.AspNetCore.Routing.EndpointMiddleware
+Properties: 
+    {"EventId":{"Id":1,"Name":"ExecutedEndpoint"},"RequestId":"0HNF6VC8PR76R:00000006","RequestPath":"/api/Auth/login","ConnectionId":"0HNF6VC8PR76R","MachineName":"ONYX","ThreadId":26,"Application":"CleanArchitectureAPI"}
+2025-08-29 17:56:00.572 +05:00 [INF]
+Message: Request POST /api/Auth/login completed with status code 401 in 2274ms
+Context: API.Middleware.RequestLoggingMiddleware
+Properties: 
+    {"RequestId":"0HNF6VC8PR76R:00000006","RequestPath":"/api/Auth/login","ConnectionId":"0HNF6VC8PR76R","MachineName":"ONYX","ThreadId":26,"Application":"CleanArchitectureAPI"}
+2025-08-29 17:56:00.583 +05:00 [INF]
+Message: Request finished HTTP/1.1 POST http://localhost:5145/api/Auth/login - 401 null text/plain; charset=utf-8 2351.0567ms
+Context: Microsoft.AspNetCore.Hosting.Diagnostics
+Properties: 
+    {"EventId":{"Id":2},"RequestId":"0HNF6VC8PR76R:00000006","RequestPath":"/api/Auth/login","ConnectionId":"0HNF6VC8PR76R","MachineName":"ONYX","ThreadId":26,"Application":"CleanArchitectureAPI"}
+2025-08-29 17:56:08.103 +05:00 [INF]
+Message: Request starting HTTP/1.1 POST http://localhost:5145/api/Auth/login - application/json 64
+Context: Microsoft.AspNetCore.Hosting.Diagnostics
+Properties: 
+    {"EventId":{"Id":1},"RequestId":"0HNF6VC8PR76R:00000007","RequestPath":"/api/Auth/login","ConnectionId":"0HNF6VC8PR76R","MachineName":"ONYX","ThreadId":13,"Application":"CleanArchitectureAPI"}
+2025-08-29 17:56:08.110 +05:00 [INF]
+Message: Starting request POST /api/Auth/login
+Context: API.Middleware.RequestLoggingMiddleware
+Properties: 
+    {"RequestId":"0HNF6VC8PR76R:00000007","RequestPath":"/api/Auth/login","ConnectionId":"0HNF6VC8PR76R","MachineName":"ONYX","ThreadId":13,"Application":"CleanArchitectureAPI"}
+2025-08-29 17:56:08.118 +05:00 [INF]
+Message: Executing endpoint 'API.Controllers.AuthController.Login (API)'
+Context: Microsoft.AspNetCore.Routing.EndpointMiddleware
+Properties: 
+    {"EventId":{"Name":"ExecutingEndpoint"},"RequestId":"0HNF6VC8PR76R:00000007","RequestPath":"/api/Auth/login","ConnectionId":"0HNF6VC8PR76R","MachineName":"ONYX","ThreadId":13,"Application":"CleanArchitectureAPI"}
+2025-08-29 17:56:08.123 +05:00 [INF]
+Message: Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.String]] Login(Application.Authentication.Commands.LoginCommand) on controller API.Controllers.AuthController (API).
+Context: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker
+Properties: 
+    {"EventId":{"Id":102,"Name":"ControllerActionExecuting"},"ActionId":"32589444-33fc-40d2-bbbd-3ea70835c0ed","ActionName":"API.Controllers.AuthController.Login (API)","RequestId":"0HNF6VC8PR76R:00000007","RequestPath":"/api/Auth/login","ConnectionId":"0HNF6VC8PR76R","MachineName":"ONYX","ThreadId":13,"Application":"CleanArchitectureAPI"}
+2025-08-29 17:56:08.134 +05:00 [INF]
+Message: Login attempt for user: zubair@gmail.com
+Context: API.Controllers.AuthController
+Properties: 
+    {"ActionId":"32589444-33fc-40d2-bbbd-3ea70835c0ed","ActionName":"API.Controllers.AuthController.Login (API)","RequestId":"0HNF6VC8PR76R:00000007","RequestPath":"/api/Auth/login","ConnectionId":"0HNF6VC8PR76R","MachineName":"ONYX","ThreadId":13,"Application":"CleanArchitectureAPI"}
+2025-08-29 17:56:08.140 +05:00 [INF]
+Message: Handling LoginCommand for user: zubair@gmail.com
+Context: Application.Authentication.Commands.LoginCommandHandler
+Properties: 
+    {"ActionId":"32589444-33fc-40d2-bbbd-3ea70835c0ed","ActionName":"API.Controllers.AuthController.Login (API)","RequestId":"0HNF6VC8PR76R:00000007","RequestPath":"/api/Auth/login","ConnectionId":"0HNF6VC8PR76R","MachineName":"ONYX","ThreadId":13,"Application":"CleanArchitectureAPI"}
+2025-08-29 17:56:08.145 +05:00 [INF]
+Message: Getting user with username: zubair@gmail.com
+Context: Infrastructure.Persistence.UserRepository
+Properties: 
+    {"ActionId":"32589444-33fc-40d2-bbbd-3ea70835c0ed","ActionName":"API.Controllers.AuthController.Login (API)","RequestId":"0HNF6VC8PR76R:00000007","RequestPath":"/api/Auth/login","ConnectionId":"0HNF6VC8PR76R","MachineName":"ONYX","ThreadId":13,"Application":"CleanArchitectureAPI"}
+2025-08-29 17:56:08.175 +05:00 [WRN]
+Message: User not found during login attempt: zubair@gmail.com
+Context: Application.Authentication.Commands.LoginCommandHandler
+Properties: 
+    {"ActionId":"32589444-33fc-40d2-bbbd-3ea70835c0ed","ActionName":"API.Controllers.AuthController.Login (API)","RequestId":"0HNF6VC8PR76R:00000007","RequestPath":"/api/Auth/login","ConnectionId":"0HNF6VC8PR76R","MachineName":"ONYX","ThreadId":13,"Application":"CleanArchitectureAPI"}
+2025-08-29 17:56:08.283 +05:00 [WRN]
+Message: Login failed for user: zubair@gmail.com
+Context: API.Controllers.AuthController
+Properties: 
+    {"ActionId":"32589444-33fc-40d2-bbbd-3ea70835c0ed","ActionName":"API.Controllers.AuthController.Login (API)","RequestId":"0HNF6VC8PR76R:00000007","RequestPath":"/api/Auth/login","ConnectionId":"0HNF6VC8PR76R","MachineName":"ONYX","ThreadId":13,"Application":"CleanArchitectureAPI"}
+System.Exception: Invalid username or password
+   at Application.Authentication.Commands.LoginCommandHandler.Handle(LoginCommand request, CancellationToken cancellationToken) in C:\Users\xubai\Desktop\SerilogDemo\Application\Authentication\Commands\LoginCommandHandler.cs:line 34
+   at API.Controllers.AuthController.Login(LoginCommand command) in C:\Users\xubai\Desktop\SerilogDemo\API\Controllers\AuthController.cs:line 32
+2025-08-29 17:56:08.289 +05:00 [INF]
+Message: Executing UnauthorizedObjectResult, writing value of type 'System.String'.
+Context: Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor
+Properties: 
+    {"EventId":{"Id":1,"Name":"ObjectResultExecuting"},"ActionId":"32589444-33fc-40d2-bbbd-3ea70835c0ed","ActionName":"API.Controllers.AuthController.Login (API)","RequestId":"0HNF6VC8PR76R:00000007","RequestPath":"/api/Auth/login","ConnectionId":"0HNF6VC8PR76R","MachineName":"ONYX","ThreadId":13,"Application":"CleanArchitectureAPI"}
+2025-08-29 17:56:08.293 +05:00 [INF]
+Message: Executed action API.Controllers.AuthController.Login (API) in 164.722ms
+Context: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker
+Properties: 
+    {"EventId":{"Id":105,"Name":"ActionExecuted"},"RequestId":"0HNF6VC8PR76R:00000007","RequestPath":"/api/Auth/login","ConnectionId":"0HNF6VC8PR76R","MachineName":"ONYX","ThreadId":13,"Application":"CleanArchitectureAPI"}
+2025-08-29 17:56:08.296 +05:00 [INF]
+Message: Executed endpoint 'API.Controllers.AuthController.Login (API)'
+Context: Microsoft.AspNetCore.Routing.EndpointMiddleware
+Properties: 
+    {"EventId":{"Id":1,"Name":"ExecutedEndpoint"},"RequestId":"0HNF6VC8PR76R:00000007","RequestPath":"/api/Auth/login","ConnectionId":"0HNF6VC8PR76R","MachineName":"ONYX","ThreadId":13,"Application":"CleanArchitectureAPI"}
+2025-08-29 17:56:08.299 +05:00 [INF]
+Message: Request POST /api/Auth/login completed with status code 401 in 189ms
+Context: API.Middleware.RequestLoggingMiddleware
+Properties: 
+    {"RequestId":"0HNF6VC8PR76R:00000007","RequestPath":"/api/Auth/login","ConnectionId":"0HNF6VC8PR76R","MachineName":"ONYX","ThreadId":13,"Application":"CleanArchitectureAPI"}
+2025-08-29 17:56:08.304 +05:00 [INF]
+Message: Request finished HTTP/1.1 POST http://localhost:5145/api/Auth/login - 401 null text/plain; charset=utf-8 201.4742ms
+Context: Microsoft.AspNetCore.Hosting.Diagnostics
+Properties: 
+    {"EventId":{"Id":2},"RequestId":"0HNF6VC8PR76R:00000007","RequestPath":"/api/Auth/login","ConnectionId":"0HNF6VC8PR76R","MachineName":"ONYX","ThreadId":13,"Application":"CleanArchitectureAPI"}
+2025-08-29 18:05:51.985 +05:00 [INF]
+Message: User profile is available. Using 'C:\Users\xubai\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+Context: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager
+Properties: 
+    {"EventId":{"Id":63,"Name":"UsingProfileAsKeyRepositoryWithDPAPI"},"MachineName":"ONYX","ThreadId":1,"EnvironmentName":"Development","ProcessId":21832,"ProcessName":"API","Application":"CleanArchitectureAPI"}
+2025-08-29 18:05:52.219 +05:00 [INF]
+Message: Now listening on: http://localhost:5145
+Context: Microsoft.Hosting.Lifetime
+Properties: 
+    {"EventId":{"Id":14,"Name":"ListeningOnAddress"},"MachineName":"ONYX","ThreadId":1,"EnvironmentName":"Development","ProcessId":21832,"ProcessName":"API","Application":"CleanArchitectureAPI"}
+2025-08-29 18:05:52.260 +05:00 [INF]
+Message: Application started. Press Ctrl+C to shut down.
+Context: Microsoft.Hosting.Lifetime
+Properties: 
+    {"MachineName":"ONYX","ThreadId":1,"EnvironmentName":"Development","ProcessId":21832,"ProcessName":"API","Application":"CleanArchitectureAPI"}
+2025-08-29 18:05:52.261 +05:00 [INF]
+Message: Hosting environment: Development
+Context: Microsoft.Hosting.Lifetime
+Properties: 
+    {"MachineName":"ONYX","ThreadId":1,"EnvironmentName":"Development","ProcessId":21832,"ProcessName":"API","Application":"CleanArchitectureAPI"}
+2025-08-29 18:05:52.262 +05:00 [INF]
+Message: Content root path: C:\Users\xubai\Desktop\SerilogDemo\API
+Context: Microsoft.Hosting.Lifetime
+Properties: 
+    {"MachineName":"ONYX","ThreadId":1,"EnvironmentName":"Development","ProcessId":21832,"ProcessName":"API","Application":"CleanArchitectureAPI"}
+2025-08-29 18:07:38.520 +05:00 [INF]
+Message: Request starting HTTP/1.1 POST http://localhost:5145/api/Auth/login - application/json 64
+Context: Microsoft.AspNetCore.Hosting.Diagnostics
+Properties: 
+    {"EventId":{"Id":1},"RequestId":"0HNF6VK3OJ6JQ:00000001","RequestPath":"/api/Auth/login","ConnectionId":"0HNF6VK3OJ6JQ","MachineName":"ONYX","ThreadId":12,"EnvironmentName":"Development","ProcessId":21832,"ProcessName":"API","Application":"CleanArchitectureAPI"}
+2025-08-29 18:07:38.810 +05:00 [INF]
+Message: Starting request POST /api/Auth/login
+Context: API.Middleware.RequestLoggingMiddleware
+Properties: 
+    {"RequestId":"0HNF6VK3OJ6JQ:00000001","RequestPath":"/api/Auth/login","ConnectionId":"0HNF6VK3OJ6JQ","MachineName":"ONYX","ThreadId":12,"EnvironmentName":"Development","ProcessId":21832,"ProcessName":"API","Application":"CleanArchitectureAPI"}
+2025-08-29 18:07:39.038 +05:00 [INF]
+Message: Executing endpoint 'API.Controllers.AuthController.Login (API)'
+Context: Microsoft.AspNetCore.Routing.EndpointMiddleware
+Properties: 
+    {"EventId":{"Name":"ExecutingEndpoint"},"RequestId":"0HNF6VK3OJ6JQ:00000001","RequestPath":"/api/Auth/login","ConnectionId":"0HNF6VK3OJ6JQ","MachineName":"ONYX","ThreadId":12,"EnvironmentName":"Development","ProcessId":21832,"ProcessName":"API","Application":"CleanArchitectureAPI"}
+2025-08-29 18:07:39.115 +05:00 [INF]
+Message: Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.String]] Login(Application.Authentication.Commands.LoginCommand) on controller API.Controllers.AuthController (API).
+Context: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker
+Properties: 
+    {"EventId":{"Id":102,"Name":"ControllerActionExecuting"},"ActionId":"a74ccc40-671a-48ec-8026-2f52ad4b55ef","ActionName":"API.Controllers.AuthController.Login (API)","RequestId":"0HNF6VK3OJ6JQ:00000001","RequestPath":"/api/Auth/login","ConnectionId":"0HNF6VK3OJ6JQ","MachineName":"ONYX","ThreadId":12,"EnvironmentName":"Development","ProcessId":21832,"ProcessName":"API","Application":"CleanArchitectureAPI"}
+2025-08-29 18:07:39.223 +05:00 [INF]
+Message: Login attempt for user: zubair@gmail.com
+Context: API.Controllers.AuthController
+Properties: 
+    {"ActionId":"a74ccc40-671a-48ec-8026-2f52ad4b55ef","ActionName":"API.Controllers.AuthController.Login (API)","RequestId":"0HNF6VK3OJ6JQ:00000001","RequestPath":"/api/Auth/login","ConnectionId":"0HNF6VK3OJ6JQ","MachineName":"ONYX","ThreadId":12,"EnvironmentName":"Development","ProcessId":21832,"ProcessName":"API","Application":"CleanArchitectureAPI"}
+2025-08-29 18:07:39.571 +05:00 [INF]
+Message: Handling LoginCommand for user: zubair@gmail.com
+Context: Application.Authentication.Commands.LoginCommandHandler
+Properties: 
+    {"ActionId":"a74ccc40-671a-48ec-8026-2f52ad4b55ef","ActionName":"API.Controllers.AuthController.Login (API)","RequestId":"0HNF6VK3OJ6JQ:00000001","RequestPath":"/api/Auth/login","ConnectionId":"0HNF6VK3OJ6JQ","MachineName":"ONYX","ThreadId":12,"EnvironmentName":"Development","ProcessId":21832,"ProcessName":"API","Application":"CleanArchitectureAPI"}
+2025-08-29 18:07:39.578 +05:00 [INF]
+Message: Getting user with username: zubair@gmail.com
+Context: Infrastructure.Persistence.UserRepository
+Properties: 
+    {"ActionId":"a74ccc40-671a-48ec-8026-2f52ad4b55ef","ActionName":"API.Controllers.AuthController.Login (API)","RequestId":"0HNF6VK3OJ6JQ:00000001","RequestPath":"/api/Auth/login","ConnectionId":"0HNF6VK3OJ6JQ","MachineName":"ONYX","ThreadId":12,"EnvironmentName":"Development","ProcessId":21832,"ProcessName":"API","Application":"CleanArchitectureAPI"}
+2025-08-29 18:07:40.805 +05:00 [WRN]
+Message: User not found during login attempt: zubair@gmail.com
+Context: Application.Authentication.Commands.LoginCommandHandler
+Properties: 
+    {"ActionId":"a74ccc40-671a-48ec-8026-2f52ad4b55ef","ActionName":"API.Controllers.AuthController.Login (API)","RequestId":"0HNF6VK3OJ6JQ:00000001","RequestPath":"/api/Auth/login","ConnectionId":"0HNF6VK3OJ6JQ","MachineName":"ONYX","ThreadId":12,"EnvironmentName":"Development","ProcessId":21832,"ProcessName":"API","Application":"CleanArchitectureAPI"}
+2025-08-29 18:07:41.212 +05:00 [WRN]
+Message: Login failed for user: zubair@gmail.com
+Context: API.Controllers.AuthController
+Properties: 
+    {"ActionId":"a74ccc40-671a-48ec-8026-2f52ad4b55ef","ActionName":"API.Controllers.AuthController.Login (API)","RequestId":"0HNF6VK3OJ6JQ:00000001","RequestPath":"/api/Auth/login","ConnectionId":"0HNF6VK3OJ6JQ","MachineName":"ONYX","ThreadId":12,"EnvironmentName":"Development","ProcessId":21832,"ProcessName":"API","ExceptionDetail":{"Type":"System.Exception","HResult":-2146233088,"Message":"Invalid username or password","Source":"Application","TargetSite":"Void MoveNext()"},"Application":"CleanArchitectureAPI"}
+System.Exception: Invalid username or password
+   at Application.Authentication.Commands.LoginCommandHandler.Handle(LoginCommand request, CancellationToken cancellationToken) in C:\Users\xubai\Desktop\SerilogDemo\Application\Authentication\Commands\LoginCommandHandler.cs:line 34
+   at API.Controllers.AuthController.Login(LoginCommand command) in C:\Users\xubai\Desktop\SerilogDemo\API\Controllers\AuthController.cs:line 32
+2025-08-29 18:07:41.300 +05:00 [INF]
+Message: Executing UnauthorizedObjectResult, writing value of type 'System.String'.
+Context: Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor
+Properties: 
+    {"EventId":{"Id":1,"Name":"ObjectResultExecuting"},"ActionId":"a74ccc40-671a-48ec-8026-2f52ad4b55ef","ActionName":"API.Controllers.AuthController.Login (API)","RequestId":"0HNF6VK3OJ6JQ:00000001","RequestPath":"/api/Auth/login","ConnectionId":"0HNF6VK3OJ6JQ","MachineName":"ONYX","ThreadId":12,"EnvironmentName":"Development","ProcessId":21832,"ProcessName":"API","Application":"CleanArchitectureAPI"}
+2025-08-29 18:07:41.327 +05:00 [INF]
+Message: Executed action API.Controllers.AuthController.Login (API) in 2198.0795ms
+Context: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker
+Properties: 
+    {"EventId":{"Id":105,"Name":"ActionExecuted"},"RequestId":"0HNF6VK3OJ6JQ:00000001","RequestPath":"/api/Auth/login","ConnectionId":"0HNF6VK3OJ6JQ","MachineName":"ONYX","ThreadId":12,"EnvironmentName":"Development","ProcessId":21832,"ProcessName":"API","Application":"CleanArchitectureAPI"}
+2025-08-29 18:07:41.336 +05:00 [INF]
+Message: Executed endpoint 'API.Controllers.AuthController.Login (API)'
+Context: Microsoft.AspNetCore.Routing.EndpointMiddleware
+Properties: 
+    {"EventId":{"Id":1,"Name":"ExecutedEndpoint"},"RequestId":"0HNF6VK3OJ6JQ:00000001","RequestPath":"/api/Auth/login","ConnectionId":"0HNF6VK3OJ6JQ","MachineName":"ONYX","ThreadId":12,"EnvironmentName":"Development","ProcessId":21832,"ProcessName":"API","Application":"CleanArchitectureAPI"}
+2025-08-29 18:07:41.341 +05:00 [INF]
+Message: Request POST /api/Auth/login completed with status code 401 in 2540ms
+Context: API.Middleware.RequestLoggingMiddleware
+Properties: 
+    {"RequestId":"0HNF6VK3OJ6JQ:00000001","RequestPath":"/api/Auth/login","ConnectionId":"0HNF6VK3OJ6JQ","MachineName":"ONYX","ThreadId":12,"EnvironmentName":"Development","ProcessId":21832,"ProcessName":"API","Application":"CleanArchitectureAPI"}
+2025-08-29 18:07:41.366 +05:00 [INF]
+Message: Request finished HTTP/1.1 POST http://localhost:5145/api/Auth/login - 401 null text/plain; charset=utf-8 2871.0509ms
+Context: Microsoft.AspNetCore.Hosting.Diagnostics
+Properties: 
+    {"EventId":{"Id":2},"RequestId":"0HNF6VK3OJ6JQ:00000001","RequestPath":"/api/Auth/login","ConnectionId":"0HNF6VK3OJ6JQ","MachineName":"ONYX","ThreadId":12,"EnvironmentName":"Development","ProcessId":21832,"ProcessName":"API","Application":"CleanArchitectureAPI"}
+2025-08-29 18:08:08.068 +05:00 [INF]
+Message: Request starting HTTP/1.1 POST http://localhost:5145/api/Auth/login - application/json 64
+Context: Microsoft.AspNetCore.Hosting.Diagnostics
+Properties: 
+    {"EventId":{"Id":1},"RequestId":"0HNF6VK3OJ6JQ:00000002","RequestPath":"/api/Auth/login","ConnectionId":"0HNF6VK3OJ6JQ","MachineName":"ONYX","ThreadId":15,"EnvironmentName":"Development","ProcessId":21832,"ProcessName":"API","Application":"CleanArchitectureAPI"}
+2025-08-29 18:08:08.082 +05:00 [INF]
+Message: Starting request POST /api/Auth/login
+Context: API.Middleware.RequestLoggingMiddleware
+Properties: 
+    {"RequestId":"0HNF6VK3OJ6JQ:00000002","RequestPath":"/api/Auth/login","ConnectionId":"0HNF6VK3OJ6JQ","MachineName":"ONYX","ThreadId":15,"EnvironmentName":"Development","ProcessId":21832,"ProcessName":"API","Application":"CleanArchitectureAPI"}
+2025-08-29 18:08:08.092 +05:00 [INF]
+Message: Executing endpoint 'API.Controllers.AuthController.Login (API)'
+Context: Microsoft.AspNetCore.Routing.EndpointMiddleware
+Properties: 
+    {"EventId":{"Name":"ExecutingEndpoint"},"RequestId":"0HNF6VK3OJ6JQ:00000002","RequestPath":"/api/Auth/login","ConnectionId":"0HNF6VK3OJ6JQ","MachineName":"ONYX","ThreadId":15,"EnvironmentName":"Development","ProcessId":21832,"ProcessName":"API","Application":"CleanArchitectureAPI"}
+2025-08-29 18:08:08.146 +05:00 [INF]
+Message: Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.String]] Login(Application.Authentication.Commands.LoginCommand) on controller API.Controllers.AuthController (API).
+Context: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker
+Properties: 
+    {"EventId":{"Id":102,"Name":"ControllerActionExecuting"},"ActionId":"a74ccc40-671a-48ec-8026-2f52ad4b55ef","ActionName":"API.Controllers.AuthController.Login (API)","RequestId":"0HNF6VK3OJ6JQ:00000002","RequestPath":"/api/Auth/login","ConnectionId":"0HNF6VK3OJ6JQ","MachineName":"ONYX","ThreadId":15,"EnvironmentName":"Development","ProcessId":21832,"ProcessName":"API","Application":"CleanArchitectureAPI"}
+2025-08-29 18:08:08.151 +05:00 [INF]
+Message: Login attempt for user: zubair@gmail.com
+Context: API.Controllers.AuthController
+Properties: 
+    {"ActionId":"a74ccc40-671a-48ec-8026-2f52ad4b55ef","ActionName":"API.Controllers.AuthController.Login (API)","RequestId":"0HNF6VK3OJ6JQ:00000002","RequestPath":"/api/Auth/login","ConnectionId":"0HNF6VK3OJ6JQ","MachineName":"ONYX","ThreadId":15,"EnvironmentName":"Development","ProcessId":21832,"ProcessName":"API","Application":"CleanArchitectureAPI"}
+2025-08-29 18:08:08.155 +05:00 [INF]
+Message: Handling LoginCommand for user: zubair@gmail.com
+Context: Application.Authentication.Commands.LoginCommandHandler
+Properties: 
+    {"ActionId":"a74ccc40-671a-48ec-8026-2f52ad4b55ef","ActionName":"API.Controllers.AuthController.Login (API)","RequestId":"0HNF6VK3OJ6JQ:00000002","RequestPath":"/api/Auth/login","ConnectionId":"0HNF6VK3OJ6JQ","MachineName":"ONYX","ThreadId":15,"EnvironmentName":"Development","ProcessId":21832,"ProcessName":"API","Application":"CleanArchitectureAPI"}
+2025-08-29 18:08:08.157 +05:00 [INF]
+Message: Getting user with username: zubair@gmail.com
+Context: Infrastructure.Persistence.UserRepository
+Properties: 
+    {"ActionId":"a74ccc40-671a-48ec-8026-2f52ad4b55ef","ActionName":"API.Controllers.AuthController.Login (API)","RequestId":"0HNF6VK3OJ6JQ:00000002","RequestPath":"/api/Auth/login","ConnectionId":"0HNF6VK3OJ6JQ","MachineName":"ONYX","ThreadId":15,"EnvironmentName":"Development","ProcessId":21832,"ProcessName":"API","Application":"CleanArchitectureAPI"}
+2025-08-29 18:08:08.234 +05:00 [WRN]
+Message: User not found during login attempt: zubair@gmail.com
+Context: Application.Authentication.Commands.LoginCommandHandler
+Properties: 
+    {"ActionId":"a74ccc40-671a-48ec-8026-2f52ad4b55ef","ActionName":"API.Controllers.AuthController.Login (API)","RequestId":"0HNF6VK3OJ6JQ:00000002","RequestPath":"/api/Auth/login","ConnectionId":"0HNF6VK3OJ6JQ","MachineName":"ONYX","ThreadId":15,"EnvironmentName":"Development","ProcessId":21832,"ProcessName":"API","Application":"CleanArchitectureAPI"}
+2025-08-29 18:08:08.445 +05:00 [WRN]
+Message: Login failed for user: zubair@gmail.com
+Context: API.Controllers.AuthController
+Properties: 
+    {"ActionId":"a74ccc40-671a-48ec-8026-2f52ad4b55ef","ActionName":"API.Controllers.AuthController.Login (API)","RequestId":"0HNF6VK3OJ6JQ:00000002","RequestPath":"/api/Auth/login","ConnectionId":"0HNF6VK3OJ6JQ","MachineName":"ONYX","ThreadId":15,"EnvironmentName":"Development","ProcessId":21832,"ProcessName":"API","ExceptionDetail":{"Type":"System.Exception","HResult":-2146233088,"Message":"Invalid username or password","Source":"Application","TargetSite":"Void MoveNext()"},"Application":"CleanArchitectureAPI"}
+System.Exception: Invalid username or password
+   at Application.Authentication.Commands.LoginCommandHandler.Handle(LoginCommand request, CancellationToken cancellationToken) in C:\Users\xubai\Desktop\SerilogDemo\Application\Authentication\Commands\LoginCommandHandler.cs:line 34
+   at API.Controllers.AuthController.Login(LoginCommand command) in C:\Users\xubai\Desktop\SerilogDemo\API\Controllers\AuthController.cs:line 32
+2025-08-29 18:08:08.456 +05:00 [INF]
+Message: Executing UnauthorizedObjectResult, writing value of type 'System.String'.
+Context: Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor
+Properties: 
+    {"EventId":{"Id":1,"Name":"ObjectResultExecuting"},"ActionId":"a74ccc40-671a-48ec-8026-2f52ad4b55ef","ActionName":"API.Controllers.AuthController.Login (API)","RequestId":"0HNF6VK3OJ6JQ:00000002","RequestPath":"/api/Auth/login","ConnectionId":"0HNF6VK3OJ6JQ","MachineName":"ONYX","ThreadId":15,"EnvironmentName":"Development","ProcessId":21832,"ProcessName":"API","Application":"CleanArchitectureAPI"}
+2025-08-29 18:08:08.463 +05:00 [INF]
+Message: Executed action API.Controllers.AuthController.Login (API) in 313.8847ms
+Context: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker
+Properties: 
+    {"EventId":{"Id":105,"Name":"ActionExecuted"},"RequestId":"0HNF6VK3OJ6JQ:00000002","RequestPath":"/api/Auth/login","ConnectionId":"0HNF6VK3OJ6JQ","MachineName":"ONYX","ThreadId":15,"EnvironmentName":"Development","ProcessId":21832,"ProcessName":"API","Application":"CleanArchitectureAPI"}
+2025-08-29 18:08:08.468 +05:00 [INF]
+Message: Executed endpoint 'API.Controllers.AuthController.Login (API)'
+Context: Microsoft.AspNetCore.Routing.EndpointMiddleware
+Properties: 
+    {"EventId":{"Id":1,"Name":"ExecutedEndpoint"},"RequestId":"0HNF6VK3OJ6JQ:00000002","RequestPath":"/api/Auth/login","ConnectionId":"0HNF6VK3OJ6JQ","MachineName":"ONYX","ThreadId":15,"EnvironmentName":"Development","ProcessId":21832,"ProcessName":"API","Application":"CleanArchitectureAPI"}
+2025-08-29 18:08:08.474 +05:00 [INF]
+Message: Request POST /api/Auth/login completed with status code 401 in 391ms
+Context: API.Middleware.RequestLoggingMiddleware
+Properties: 
+    {"RequestId":"0HNF6VK3OJ6JQ:00000002","RequestPath":"/api/Auth/login","ConnectionId":"0HNF6VK3OJ6JQ","MachineName":"ONYX","ThreadId":15,"EnvironmentName":"Development","ProcessId":21832,"ProcessName":"API","Application":"CleanArchitectureAPI"}
+2025-08-29 18:08:08.480 +05:00 [INF]
+Message: Request finished HTTP/1.1 POST http://localhost:5145/api/Auth/login - 401 null text/plain; charset=utf-8 414.2057ms
+Context: Microsoft.AspNetCore.Hosting.Diagnostics
+Properties: 
+    {"EventId":{"Id":2},"RequestId":"0HNF6VK3OJ6JQ:00000002","RequestPath":"/api/Auth/login","ConnectionId":"0HNF6VK3OJ6JQ","MachineName":"ONYX","ThreadId":15,"EnvironmentName":"Development","ProcessId":21832,"ProcessName":"API","Application":"CleanArchitectureAPI"}
+2025-08-29 18:08:11.406 +05:00 [INF]
+Message: Request starting HTTP/1.1 POST http://localhost:5145/api/Auth/login - application/json 64
+Context: Microsoft.AspNetCore.Hosting.Diagnostics
+Properties: 
+    {"EventId":{"Id":1},"RequestId":"0HNF6VK3OJ6JQ:00000003","RequestPath":"/api/Auth/login","ConnectionId":"0HNF6VK3OJ6JQ","MachineName":"ONYX","ThreadId":18,"EnvironmentName":"Development","ProcessId":21832,"ProcessName":"API","Application":"CleanArchitectureAPI"}
+2025-08-29 18:08:11.411 +05:00 [INF]
+Message: Starting request POST /api/Auth/login
+Context: API.Middleware.RequestLoggingMiddleware
+Properties: 
+    {"RequestId":"0HNF6VK3OJ6JQ:00000003","RequestPath":"/api/Auth/login","ConnectionId":"0HNF6VK3OJ6JQ","MachineName":"ONYX","ThreadId":18,"EnvironmentName":"Development","ProcessId":21832,"ProcessName":"API","Application":"CleanArchitectureAPI"}
+2025-08-29 18:08:11.422 +05:00 [INF]
+Message: Executing endpoint 'API.Controllers.AuthController.Login (API)'
+Context: Microsoft.AspNetCore.Routing.EndpointMiddleware
+Properties: 
+    {"EventId":{"Name":"ExecutingEndpoint"},"RequestId":"0HNF6VK3OJ6JQ:00000003","RequestPath":"/api/Auth/login","ConnectionId":"0HNF6VK3OJ6JQ","MachineName":"ONYX","ThreadId":18,"EnvironmentName":"Development","ProcessId":21832,"ProcessName":"API","Application":"CleanArchitectureAPI"}
+2025-08-29 18:08:11.425 +05:00 [INF]
+Message: Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.String]] Login(Application.Authentication.Commands.LoginCommand) on controller API.Controllers.AuthController (API).
+Context: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker
+Properties: 
+    {"EventId":{"Id":102,"Name":"ControllerActionExecuting"},"ActionId":"a74ccc40-671a-48ec-8026-2f52ad4b55ef","ActionName":"API.Controllers.AuthController.Login (API)","RequestId":"0HNF6VK3OJ6JQ:00000003","RequestPath":"/api/Auth/login","ConnectionId":"0HNF6VK3OJ6JQ","MachineName":"ONYX","ThreadId":18,"EnvironmentName":"Development","ProcessId":21832,"ProcessName":"API","Application":"CleanArchitectureAPI"}
+2025-08-29 18:08:11.432 +05:00 [INF]
+Message: Login attempt for user: zubair@gmail.com
+Context: API.Controllers.AuthController
+Properties: 
+    {"ActionId":"a74ccc40-671a-48ec-8026-2f52ad4b55ef","ActionName":"API.Controllers.AuthController.Login (API)","RequestId":"0HNF6VK3OJ6JQ:00000003","RequestPath":"/api/Auth/login","ConnectionId":"0HNF6VK3OJ6JQ","MachineName":"ONYX","ThreadId":18,"EnvironmentName":"Development","ProcessId":21832,"ProcessName":"API","Application":"CleanArchitectureAPI"}
+2025-08-29 18:08:11.447 +05:00 [INF]
+Message: Handling LoginCommand for user: zubair@gmail.com
+Context: Application.Authentication.Commands.LoginCommandHandler
+Properties: 
+    {"ActionId":"a74ccc40-671a-48ec-8026-2f52ad4b55ef","ActionName":"API.Controllers.AuthController.Login (API)","RequestId":"0HNF6VK3OJ6JQ:00000003","RequestPath":"/api/Auth/login","ConnectionId":"0HNF6VK3OJ6JQ","MachineName":"ONYX","ThreadId":18,"EnvironmentName":"Development","ProcessId":21832,"ProcessName":"API","Application":"CleanArchitectureAPI"}
+2025-08-29 18:08:11.451 +05:00 [INF]
+Message: Getting user with username: zubair@gmail.com
+Context: Infrastructure.Persistence.UserRepository
+Properties: 
+    {"ActionId":"a74ccc40-671a-48ec-8026-2f52ad4b55ef","ActionName":"API.Controllers.AuthController.Login (API)","RequestId":"0HNF6VK3OJ6JQ:00000003","RequestPath":"/api/Auth/login","ConnectionId":"0HNF6VK3OJ6JQ","MachineName":"ONYX","ThreadId":18,"EnvironmentName":"Development","ProcessId":21832,"ProcessName":"API","Application":"CleanArchitectureAPI"}
+2025-08-29 18:08:11.568 +05:00 [WRN]
+Message: User not found during login attempt: zubair@gmail.com
+Context: Application.Authentication.Commands.LoginCommandHandler
+Properties: 
+    {"ActionId":"a74ccc40-671a-48ec-8026-2f52ad4b55ef","ActionName":"API.Controllers.AuthController.Login (API)","RequestId":"0HNF6VK3OJ6JQ:00000003","RequestPath":"/api/Auth/login","ConnectionId":"0HNF6VK3OJ6JQ","MachineName":"ONYX","ThreadId":18,"EnvironmentName":"Development","ProcessId":21832,"ProcessName":"API","Application":"CleanArchitectureAPI"}
+2025-08-29 18:08:11.735 +05:00 [WRN]
+Message: Login failed for user: zubair@gmail.com
+Context: API.Controllers.AuthController
+Properties: 
+    {"ActionId":"a74ccc40-671a-48ec-8026-2f52ad4b55ef","ActionName":"API.Controllers.AuthController.Login (API)","RequestId":"0HNF6VK3OJ6JQ:00000003","RequestPath":"/api/Auth/login","ConnectionId":"0HNF6VK3OJ6JQ","MachineName":"ONYX","ThreadId":18,"EnvironmentName":"Development","ProcessId":21832,"ProcessName":"API","ExceptionDetail":{"Type":"System.Exception","HResult":-2146233088,"Message":"Invalid username or password","Source":"Application","TargetSite":"Void MoveNext()"},"Application":"CleanArchitectureAPI"}
+System.Exception: Invalid username or password
+   at Application.Authentication.Commands.LoginCommandHandler.Handle(LoginCommand request, CancellationToken cancellationToken) in C:\Users\xubai\Desktop\SerilogDemo\Application\Authentication\Commands\LoginCommandHandler.cs:line 34
+   at API.Controllers.AuthController.Login(LoginCommand command) in C:\Users\xubai\Desktop\SerilogDemo\API\Controllers\AuthController.cs:line 32
+2025-08-29 18:08:11.743 +05:00 [INF]
+Message: Executing UnauthorizedObjectResult, writing value of type 'System.String'.
+Context: Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor
+Properties: 
+    {"EventId":{"Id":1,"Name":"ObjectResultExecuting"},"ActionId":"a74ccc40-671a-48ec-8026-2f52ad4b55ef","ActionName":"API.Controllers.AuthController.Login (API)","RequestId":"0HNF6VK3OJ6JQ:00000003","RequestPath":"/api/Auth/login","ConnectionId":"0HNF6VK3OJ6JQ","MachineName":"ONYX","ThreadId":18,"EnvironmentName":"Development","ProcessId":21832,"ProcessName":"API","Application":"CleanArchitectureAPI"}
+2025-08-29 18:08:11.748 +05:00 [INF]
+Message: Executed action API.Controllers.AuthController.Login (API) in 317.2855ms
+Context: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker
+Properties: 
+    {"EventId":{"Id":105,"Name":"ActionExecuted"},"RequestId":"0HNF6VK3OJ6JQ:00000003","RequestPath":"/api/Auth/login","ConnectionId":"0HNF6VK3OJ6JQ","MachineName":"ONYX","ThreadId":18,"EnvironmentName":"Development","ProcessId":21832,"ProcessName":"API","Application":"CleanArchitectureAPI"}
+2025-08-29 18:08:11.752 +05:00 [INF]
+Message: Executed endpoint 'API.Controllers.AuthController.Login (API)'
+Context: Microsoft.AspNetCore.Routing.EndpointMiddleware
+Properties: 
+    {"EventId":{"Id":1,"Name":"ExecutedEndpoint"},"RequestId":"0HNF6VK3OJ6JQ:00000003","RequestPath":"/api/Auth/login","ConnectionId":"0HNF6VK3OJ6JQ","MachineName":"ONYX","ThreadId":18,"EnvironmentName":"Development","ProcessId":21832,"ProcessName":"API","Application":"CleanArchitectureAPI"}
+2025-08-29 18:08:11.756 +05:00 [INF]
+Message: Request POST /api/Auth/login completed with status code 401 in 345ms
+Context: API.Middleware.RequestLoggingMiddleware
+Properties: 
+    {"RequestId":"0HNF6VK3OJ6JQ:00000003","RequestPath":"/api/Auth/login","ConnectionId":"0HNF6VK3OJ6JQ","MachineName":"ONYX","ThreadId":18,"EnvironmentName":"Development","ProcessId":21832,"ProcessName":"API","Application":"CleanArchitectureAPI"}
+2025-08-29 18:08:11.761 +05:00 [INF]
+Message: Request finished HTTP/1.1 POST http://localhost:5145/api/Auth/login - 401 null text/plain; charset=utf-8 354.7139ms
+Context: Microsoft.AspNetCore.Hosting.Diagnostics
+Properties: 
+    {"EventId":{"Id":2},"RequestId":"0HNF6VK3OJ6JQ:00000003","RequestPath":"/api/Auth/login","ConnectionId":"0HNF6VK3OJ6JQ","MachineName":"ONYX","ThreadId":18,"EnvironmentName":"Development","ProcessId":21832,"ProcessName":"API","Application":"CleanArchitectureAPI"}
+2025-08-29 18:08:13.662 +05:00 [INF]
+Message: Request starting HTTP/1.1 POST http://localhost:5145/api/Auth/login - application/json 64
+Context: Microsoft.AspNetCore.Hosting.Diagnostics
+Properties: 
+    {"EventId":{"Id":1},"RequestId":"0HNF6VK3OJ6JQ:00000004","RequestPath":"/api/Auth/login","ConnectionId":"0HNF6VK3OJ6JQ","MachineName":"ONYX","ThreadId":19,"EnvironmentName":"Development","ProcessId":21832,"ProcessName":"API","Application":"CleanArchitectureAPI"}
+2025-08-29 18:08:13.666 +05:00 [INF]
+Message: Starting request POST /api/Auth/login
+Context: API.Middleware.RequestLoggingMiddleware
+Properties: 
+    {"RequestId":"0HNF6VK3OJ6JQ:00000004","RequestPath":"/api/Auth/login","ConnectionId":"0HNF6VK3OJ6JQ","MachineName":"ONYX","ThreadId":19,"EnvironmentName":"Development","ProcessId":21832,"ProcessName":"API","Application":"CleanArchitectureAPI"}
+2025-08-29 18:08:13.669 +05:00 [INF]
+Message: Executing endpoint 'API.Controllers.AuthController.Login (API)'
+Context: Microsoft.AspNetCore.Routing.EndpointMiddleware
+Properties: 
+    {"EventId":{"Name":"ExecutingEndpoint"},"RequestId":"0HNF6VK3OJ6JQ:00000004","RequestPath":"/api/Auth/login","ConnectionId":"0HNF6VK3OJ6JQ","MachineName":"ONYX","ThreadId":19,"EnvironmentName":"Development","ProcessId":21832,"ProcessName":"API","Application":"CleanArchitectureAPI"}
+2025-08-29 18:08:13.674 +05:00 [INF]
+Message: Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.String]] Login(Application.Authentication.Commands.LoginCommand) on controller API.Controllers.AuthController (API).
+Context: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker
+Properties: 
+    {"EventId":{"Id":102,"Name":"ControllerActionExecuting"},"ActionId":"a74ccc40-671a-48ec-8026-2f52ad4b55ef","ActionName":"API.Controllers.AuthController.Login (API)","RequestId":"0HNF6VK3OJ6JQ:00000004","RequestPath":"/api/Auth/login","ConnectionId":"0HNF6VK3OJ6JQ","MachineName":"ONYX","ThreadId":19,"EnvironmentName":"Development","ProcessId":21832,"ProcessName":"API","Application":"CleanArchitectureAPI"}
+2025-08-29 18:08:13.682 +05:00 [INF]
+Message: Login attempt for user: zubair@gmail.com
+Context: API.Controllers.AuthController
+Properties: 
+    {"ActionId":"a74ccc40-671a-48ec-8026-2f52ad4b55ef","ActionName":"API.Controllers.AuthController.Login (API)","RequestId":"0HNF6VK3OJ6JQ:00000004","RequestPath":"/api/Auth/login","ConnectionId":"0HNF6VK3OJ6JQ","MachineName":"ONYX","ThreadId":19,"EnvironmentName":"Development","ProcessId":21832,"ProcessName":"API","Application":"CleanArchitectureAPI"}
+2025-08-29 18:08:13.686 +05:00 [INF]
+Message: Handling LoginCommand for user: zubair@gmail.com
+Context: Application.Authentication.Commands.LoginCommandHandler
+Properties: 
+    {"ActionId":"a74ccc40-671a-48ec-8026-2f52ad4b55ef","ActionName":"API.Controllers.AuthController.Login (API)","RequestId":"0HNF6VK3OJ6JQ:00000004","RequestPath":"/api/Auth/login","ConnectionId":"0HNF6VK3OJ6JQ","MachineName":"ONYX","ThreadId":19,"EnvironmentName":"Development","ProcessId":21832,"ProcessName":"API","Application":"CleanArchitectureAPI"}
+2025-08-29 18:08:13.691 +05:00 [INF]
+Message: Getting user with username: zubair@gmail.com
+Context: Infrastructure.Persistence.UserRepository
+Properties: 
+    {"ActionId":"a74ccc40-671a-48ec-8026-2f52ad4b55ef","ActionName":"API.Controllers.AuthController.Login (API)","RequestId":"0HNF6VK3OJ6JQ:00000004","RequestPath":"/api/Auth/login","ConnectionId":"0HNF6VK3OJ6JQ","MachineName":"ONYX","ThreadId":19,"EnvironmentName":"Development","ProcessId":21832,"ProcessName":"API","Application":"CleanArchitectureAPI"}
+2025-08-29 18:08:13.697 +05:00 [WRN]
+Message: User not found during login attempt: zubair@gmail.com
+Context: Application.Authentication.Commands.LoginCommandHandler
+Properties: 
+    {"ActionId":"a74ccc40-671a-48ec-8026-2f52ad4b55ef","ActionName":"API.Controllers.AuthController.Login (API)","RequestId":"0HNF6VK3OJ6JQ:00000004","RequestPath":"/api/Auth/login","ConnectionId":"0HNF6VK3OJ6JQ","MachineName":"ONYX","ThreadId":19,"EnvironmentName":"Development","ProcessId":21832,"ProcessName":"API","Application":"CleanArchitectureAPI"}
+2025-08-29 18:08:13.896 +05:00 [WRN]
+Message: Login failed for user: zubair@gmail.com
+Context: API.Controllers.AuthController
+Properties: 
+    {"ActionId":"a74ccc40-671a-48ec-8026-2f52ad4b55ef","ActionName":"API.Controllers.AuthController.Login (API)","RequestId":"0HNF6VK3OJ6JQ:00000004","RequestPath":"/api/Auth/login","ConnectionId":"0HNF6VK3OJ6JQ","MachineName":"ONYX","ThreadId":19,"EnvironmentName":"Development","ProcessId":21832,"ProcessName":"API","ExceptionDetail":{"Type":"System.Exception","HResult":-2146233088,"Message":"Invalid username or password","Source":"Application","TargetSite":"Void MoveNext()"},"Application":"CleanArchitectureAPI"}
+System.Exception: Invalid username or password
+   at Application.Authentication.Commands.LoginCommandHandler.Handle(LoginCommand request, CancellationToken cancellationToken) in C:\Users\xubai\Desktop\SerilogDemo\Application\Authentication\Commands\LoginCommandHandler.cs:line 34
+   at API.Controllers.AuthController.Login(LoginCommand command) in C:\Users\xubai\Desktop\SerilogDemo\API\Controllers\AuthController.cs:line 32
+2025-08-29 18:08:13.904 +05:00 [INF]
+Message: Executing UnauthorizedObjectResult, writing value of type 'System.String'.
+Context: Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor
+Properties: 
+    {"EventId":{"Id":1,"Name":"ObjectResultExecuting"},"ActionId":"a74ccc40-671a-48ec-8026-2f52ad4b55ef","ActionName":"API.Controllers.AuthController.Login (API)","RequestId":"0HNF6VK3OJ6JQ:00000004","RequestPath":"/api/Auth/login","ConnectionId":"0HNF6VK3OJ6JQ","MachineName":"ONYX","ThreadId":19,"EnvironmentName":"Development","ProcessId":21832,"ProcessName":"API","Application":"CleanArchitectureAPI"}
+2025-08-29 18:08:13.909 +05:00 [INF]
+Message: Executed action API.Controllers.AuthController.Login (API) in 229.0434ms
+Context: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker
+Properties: 
+    {"EventId":{"Id":105,"Name":"ActionExecuted"},"RequestId":"0HNF6VK3OJ6JQ:00000004","RequestPath":"/api/Auth/login","ConnectionId":"0HNF6VK3OJ6JQ","MachineName":"ONYX","ThreadId":19,"EnvironmentName":"Development","ProcessId":21832,"ProcessName":"API","Application":"CleanArchitectureAPI"}
+2025-08-29 18:08:13.914 +05:00 [INF]
+Message: Executed endpoint 'API.Controllers.AuthController.Login (API)'
+Context: Microsoft.AspNetCore.Routing.EndpointMiddleware
+Properties: 
+    {"EventId":{"Id":1,"Name":"ExecutedEndpoint"},"RequestId":"0HNF6VK3OJ6JQ:00000004","RequestPath":"/api/Auth/login","ConnectionId":"0HNF6VK3OJ6JQ","MachineName":"ONYX","ThreadId":19,"EnvironmentName":"Development","ProcessId":21832,"ProcessName":"API","Application":"CleanArchitectureAPI"}
+2025-08-29 18:08:13.919 +05:00 [INF]
+Message: Request POST /api/Auth/login completed with status code 401 in 253ms
+Context: API.Middleware.RequestLoggingMiddleware
+Properties: 
+    {"RequestId":"0HNF6VK3OJ6JQ:00000004","RequestPath":"/api/Auth/login","ConnectionId":"0HNF6VK3OJ6JQ","MachineName":"ONYX","ThreadId":19,"EnvironmentName":"Development","ProcessId":21832,"ProcessName":"API","Application":"CleanArchitectureAPI"}
+2025-08-29 18:08:13.924 +05:00 [INF]
+Message: Request finished HTTP/1.1 POST http://localhost:5145/api/Auth/login - 401 null text/plain; charset=utf-8 261.4472ms
+Context: Microsoft.AspNetCore.Hosting.Diagnostics
+Properties: 
+    {"EventId":{"Id":2},"RequestId":"0HNF6VK3OJ6JQ:00000004","RequestPath":"/api/Auth/login","ConnectionId":"0HNF6VK3OJ6JQ","MachineName":"ONYX","ThreadId":19,"EnvironmentName":"Development","ProcessId":21832,"ProcessName":"API","Application":"CleanArchitectureAPI"}
+2025-08-29 18:08:23.895 +05:00 [INF]
+Message: Application is shutting down...
+Context: Microsoft.Hosting.Lifetime
+Properties: 
+    {"MachineName":"ONYX","ThreadId":11,"EnvironmentName":"Development","ProcessId":21832,"ProcessName":"API","Application":"CleanArchitectureAPI"}

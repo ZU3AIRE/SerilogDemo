@@ -1,0 +1,12 @@
+C:\Users\xubai\Desktop\SerilogDemo\Core.Logging\bin\Debug\net9.0\Core.Logging.deps.json
+C:\Users\xubai\Desktop\SerilogDemo\Core.Logging\bin\Debug\net9.0\Core.Logging.dll
+C:\Users\xubai\Desktop\SerilogDemo\Core.Logging\bin\Debug\net9.0\Core.Logging.pdb
+C:\Users\xubai\Desktop\SerilogDemo\Core.Logging\obj\Debug\net9.0\Core.Logging.csproj.AssemblyReference.cache
+C:\Users\xubai\Desktop\SerilogDemo\Core.Logging\obj\Debug\net9.0\Core.Logging.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\xubai\Desktop\SerilogDemo\Core.Logging\obj\Debug\net9.0\Core.Logging.AssemblyInfoInputs.cache
+C:\Users\xubai\Desktop\SerilogDemo\Core.Logging\obj\Debug\net9.0\Core.Logging.AssemblyInfo.cs
+C:\Users\xubai\Desktop\SerilogDemo\Core.Logging\obj\Debug\net9.0\Core.Logging.csproj.CoreCompileInputs.cache
+C:\Users\xubai\Desktop\SerilogDemo\Core.Logging\obj\Debug\net9.0\Core.Logging.dll
+C:\Users\xubai\Desktop\SerilogDemo\Core.Logging\obj\Debug\net9.0\refint\Core.Logging.dll
+C:\Users\xubai\Desktop\SerilogDemo\Core.Logging\obj\Debug\net9.0\Core.Logging.pdb
+C:\Users\xubai\Desktop\SerilogDemo\Core.Logging\obj\Debug\net9.0\ref\Core.Logging.dll
